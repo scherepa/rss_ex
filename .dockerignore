@@ -1,0 +1,18 @@
+.env
+.git
+node_modules
+*.log
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+rss_ex
+
+vendor/
+
+.vscode/
+
+# Go build cache
+bin/
